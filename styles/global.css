@@ -129,6 +129,7 @@
   padding-top: clamp(60px, 12vw, 80px);   /* reserves space so the fixed nav never covers this content */
   font-family: Italiana, 'Hello Bride Script', 'Times New Roman', Times, serif;
   align-self: center;
+  font-size: clamp(17px, 4vw, 18px);
 }
 
 .body-title {
@@ -137,6 +138,6 @@
 }
 
 .body-title h1 {
-  font-size: 2.5em;
+  font-size: 3.5em;
   color: #333;
 }
